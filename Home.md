@@ -1,1 +1,1 @@
-Welcome to the etcher-ng wiki!
+Welcome to the etcher wiki!
